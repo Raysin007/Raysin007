@@ -6,15 +6,15 @@
 
 <br/>
 
-![Education](https://img.shields.io/badge/🎓-Add_Your_Degree_%7C_University-6C63FF?style=flat-square&labelColor=1a1a2e)
+![Education](https://img.shields.io/badge/🎓-Bachelor_In_Computer_Applications_%7C_University-6C63FF?style=flat-square&labelColor=1a1a2e)
 ![Location](https://img.shields.io/badge/📍-Darjeeling_%7C_Siliguri,_India-6C63FF?style=flat-square&labelColor=1a1a2e)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
-[![Email](https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=vercel&logoColor=white)](https://raysin.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-chettri-a354182b9/)
+[![Email](https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulchettri2020@gmail.com@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raysin007)
 
 <br/>
 
@@ -184,97 +184,7 @@ Studio 1947 is a branding, tech, and research agency. Rahul works across enginee
 | Recognition | Details |
 |---|---|
 | Hackathon Build | Designed and shipped **LiarCity**, an AI-integrated social deduction game, during a vibe-coding hackathon |
-| *Add your achievement* | *Add details* |
 
-</div>
-
-<br/>
-
----
-
-## 📜 Certifications
-
-*No certifications on record yet — add yours below, grouped by provider.*
-
-**AWS**
-
-![Add Certification](https://img.shields.io/badge/AWS-Add_Your_Certification-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-
-**Oracle**
-
-![Add Certification](https://img.shields.io/badge/Oracle-Add_Your_Certification-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-**NPTEL**
-
-![Add Certification](https://img.shields.io/badge/NPTEL-Add_Your_Certification-6C63FF?style=flat-square)
-
-**Cisco**
-
-![Add Certification](https://img.shields.io/badge/Cisco-Add_Your_Certification-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-
-<br/>
-
----
-
-## 💻 Coding Profiles
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Add_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/yourusername)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Add_Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/user/yourusername)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Add_Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/yourusername)
-[![CodeChef](https://img.shields.io/badge/CodeChef-Add_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com/users/yourusername)
-
-</div>
-
-<br/>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true&background=0D1117&stroke=8B5CF6&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="60%" />
-
-</div>
-
-<br/>
-
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=yourusername&theme=algolia&no-frame=true&column=4&margin-w=15&margin-h=15" />
-
-</div>
-
-<br/>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9" width="95%" />
-
-</div>
-
-<br/>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/yourusername/yourusername/output/github-contribution-grid-snake.svg" width="95%" />
 
 </div>
 
@@ -308,10 +218,10 @@ current_focus:
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulchettri2020@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-chettri-a354182b9/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raysin007)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=vercel&logoColor=white)](https://raysin.vercel.app/)
 
 </div>
 
